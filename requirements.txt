@@ -1,0 +1,20 @@
+# Tested on CPU (4 cores, 15 GB RAM), Python 3.13. Versions are the ones used for the paper's runs.
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.5.5
+scipy==1.18.1
+pillow==13.0.0
+lpips==0.1.4
+scikit-image==0.26.0
+opencv-python-headless==5.1.0.95
+einops==0.8.2
+timm==1.0.31
+safetensors==0.8.0
+pyiqa==0.1.16
+kornia==0.9.2
+unrar-cffi
+huggingface_hub
+# Dimma baseline only
+diffusers==0.43.0
+omegaconf==2.4.0
+albumentations==2.0.8
