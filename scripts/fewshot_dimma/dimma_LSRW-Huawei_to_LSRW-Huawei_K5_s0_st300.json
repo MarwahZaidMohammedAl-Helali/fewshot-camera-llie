@@ -1,0 +1,340 @@
+{
+ "args": {
+  "support": "LSRW-Huawei",
+  "query": "LSRW-Huawei",
+  "K": 5,
+  "seed": 0,
+  "steps": 300,
+  "qlimit": 0,
+  "tag": "",
+  "budget": 105.0
+ },
+ "support": [
+  "2038.jpg",
+  "2051.jpg",
+  "2049.jpg",
+  "2053.jpg",
+  "2064.jpg"
+ ],
+ "train_sec": 5215.233527898788,
+ "sup_light": 0.38493019342422485,
+ "summary": {
+  "dimma_oracle_psnr": [
+   22.179367519773674,
+   21.29703066125521,
+   23.037911636615338
+  ],
+  "dimma_oracle_gtmpsnr": [
+   22.291107779345694,
+   21.420266517824924,
+   23.15433416162847
+  ],
+  "dimma_oracle_ssim": [
+   0.5944643869977868,
+   0.5478677779967143,
+   0.6392433484333939
+  ],
+  "dimma_oracle_de": [
+   7.376525422090948,
+   6.73713749185864,
+   8.066341717981665
+  ],
+  "dimma_suplight_psnr": [
+   19.932983110480208,
+   18.970850085252405,
+   20.976286924382098
+  ],
+  "dimma_suplight_gtmpsnr": [
+   22.030766314875418,
+   21.185690839277413,
+   22.895264492546826
+  ],
+  "dimma_suplight_ssim": [
+   0.5740586206871668,
+   0.5297830029671048,
+   0.617041782412757
+  ],
+  "dimma_suplight_de": [
+   9.368880724929095,
+   8.530925406606858,
+   10.213475011695758
+  ]
+ },
+ "per_image": [
+  {
+   "image": "2037.jpg",
+   "dimma_oracle_psnr": 22.072987887648093,
+   "dimma_oracle_gtmpsnr": 22.197750375620444,
+   "dimma_oracle_ssim": 0.5430973575881568,
+   "dimma_oracle_de": 6.686834432650055,
+   "dimma_suplight_psnr": 22.212826444576628,
+   "dimma_suplight_gtmpsnr": 22.111340359031423,
+   "dimma_suplight_ssim": 0.542634634419679,
+   "dimma_suplight_de": 6.680676885046356
+  },
+  {
+   "image": "2039.jpg",
+   "dimma_oracle_psnr": 20.924930497058092,
+   "dimma_oracle_gtmpsnr": 21.09314274169204,
+   "dimma_oracle_ssim": 0.4586220889381421,
+   "dimma_oracle_de": 7.998432779673945,
+   "dimma_suplight_psnr": 18.831287410018966,
+   "dimma_suplight_gtmpsnr": 21.542445610498824,
+   "dimma_suplight_ssim": 0.44390813641404053,
+   "dimma_suplight_de": 9.873548103588481
+  },
+  {
+   "image": "2040.jpg",
+   "dimma_oracle_psnr": 24.541959291425883,
+   "dimma_oracle_gtmpsnr": 24.499148759725024,
+   "dimma_oracle_ssim": 0.7927086957046715,
+   "dimma_oracle_de": 5.354766757373826,
+   "dimma_suplight_psnr": 15.290652983046735,
+   "dimma_suplight_gtmpsnr": 20.564734783511746,
+   "dimma_suplight_ssim": 0.7165090804231585,
+   "dimma_suplight_de": 14.735586937885191
+  },
+  {
+   "image": "2041.jpg",
+   "dimma_oracle_psnr": 23.589066411725437,
+   "dimma_oracle_gtmpsnr": 23.33804767624531,
+   "dimma_oracle_ssim": 0.6878694213686566,
+   "dimma_oracle_de": 8.722156593036395,
+   "dimma_suplight_psnr": 21.706526239247957,
+   "dimma_suplight_gtmpsnr": 24.11910009768272,
+   "dimma_suplight_ssim": 0.6742233760910814,
+   "dimma_suplight_de": 9.149076197398404
+  },
+  {
+   "image": "2042.jpg",
+   "dimma_oracle_psnr": 23.30346326578933,
+   "dimma_oracle_gtmpsnr": 23.070465352834674,
+   "dimma_oracle_ssim": 0.6747980213924092,
+   "dimma_oracle_de": 8.097623029207039,
+   "dimma_suplight_psnr": 18.07725169681958,
+   "dimma_suplight_gtmpsnr": 23.393203494819794,
+   "dimma_suplight_ssim": 0.6111493094331045,
+   "dimma_suplight_de": 11.586456488289588
+  },
+  {
+   "image": "2043.jpg",
+   "dimma_oracle_psnr": 22.078640758838375,
+   "dimma_oracle_gtmpsnr": 22.335559738061267,
+   "dimma_oracle_ssim": 0.5476148505015865,
+   "dimma_oracle_de": 7.655242626687265,
+   "dimma_suplight_psnr": 17.589778930566226,
+   "dimma_suplight_gtmpsnr": 21.483813588556416,
+   "dimma_suplight_ssim": 0.4768150898014784,
+   "dimma_suplight_de": 11.516004794512911
+  },
+  {
+   "image": "2044.jpg",
+   "dimma_oracle_psnr": 20.946890664398154,
+   "dimma_oracle_gtmpsnr": 21.015661516086766,
+   "dimma_oracle_ssim": 0.40262015878934837,
+   "dimma_oracle_de": 8.800188765658469,
+   "dimma_suplight_psnr": 20.92161473787371,
+   "dimma_suplight_gtmpsnr": 21.009037024835656,
+   "dimma_suplight_ssim": 0.39393001204651074,
+   "dimma_suplight_de": 8.972198517855844
+  },
+  {
+   "image": "2045.jpg",
+   "dimma_oracle_psnr": 20.61957805366811,
+   "dimma_oracle_gtmpsnr": 20.526031669106665,
+   "dimma_oracle_ssim": 0.44384203304122116,
+   "dimma_oracle_de": 9.830462907848231,
+   "dimma_suplight_psnr": 20.049998387273668,
+   "dimma_suplight_gtmpsnr": 21.18719317682135,
+   "dimma_suplight_ssim": 0.4399395458411022,
+   "dimma_suplight_de": 10.270259685227632
+  },
+  {
+   "image": "2046.jpg",
+   "dimma_oracle_psnr": 20.96677150710558,
+   "dimma_oracle_gtmpsnr": 21.02908017395888,
+   "dimma_oracle_ssim": 0.43664777939377447,
+   "dimma_oracle_de": 9.381230904992508,
+   "dimma_suplight_psnr": 20.020468870043327,
+   "dimma_suplight_gtmpsnr": 21.032797647146783,
+   "dimma_suplight_ssim": 0.4263446440720506,
+   "dimma_suplight_de": 9.967584749845763
+  },
+  {
+   "image": "2047.jpg",
+   "dimma_oracle_psnr": 17.564936786571316,
+   "dimma_oracle_gtmpsnr": 17.58612677095109,
+   "dimma_oracle_ssim": 0.5100465721273392,
+   "dimma_oracle_de": 11.344642337046828,
+   "dimma_suplight_psnr": 17.70087839381005,
+   "dimma_suplight_gtmpsnr": 17.8076046450493,
+   "dimma_suplight_ssim": 0.5007758875623227,
+   "dimma_suplight_de": 11.710869394588409
+  },
+  {
+   "image": "2048.jpg",
+   "dimma_oracle_psnr": 19.729481401805092,
+   "dimma_oracle_gtmpsnr": 20.172918495607497,
+   "dimma_oracle_ssim": 0.5295974832407219,
+   "dimma_oracle_de": 9.6137096197661,
+   "dimma_suplight_psnr": 16.72318239177041,
+   "dimma_suplight_gtmpsnr": 19.60605517069915,
+   "dimma_suplight_ssim": 0.5157935945800985,
+   "dimma_suplight_de": 12.383618854535177
+  },
+  {
+   "image": "2050.jpg",
+   "dimma_oracle_psnr": 22.697746425413847,
+   "dimma_oracle_gtmpsnr": 22.73170348539987,
+   "dimma_oracle_ssim": 0.3621424338416954,
+   "dimma_oracle_de": 5.850699203515023,
+   "dimma_suplight_psnr": 19.29590027971647,
+   "dimma_suplight_gtmpsnr": 21.565139692557672,
+   "dimma_suplight_ssim": 0.35788441552285977,
+   "dimma_suplight_de": 8.539146232598787
+  },
+  {
+   "image": "2052.jpg",
+   "dimma_oracle_psnr": 23.799181986275126,
+   "dimma_oracle_gtmpsnr": 24.587724742104598,
+   "dimma_oracle_ssim": 0.6985783842314718,
+   "dimma_oracle_de": 6.040011328913255,
+   "dimma_suplight_psnr": 18.960623721072484,
+   "dimma_suplight_gtmpsnr": 24.16551640186837,
+   "dimma_suplight_ssim": 0.6901571805865578,
+   "dimma_suplight_de": 10.344630239776407
+  },
+  {
+   "image": "2054.jpg",
+   "dimma_oracle_psnr": 24.223463463974902,
+   "dimma_oracle_gtmpsnr": 24.22865950762379,
+   "dimma_oracle_ssim": 0.6035692345527186,
+   "dimma_oracle_de": 5.6923700072142545,
+   "dimma_suplight_psnr": 19.795257954600654,
+   "dimma_suplight_gtmpsnr": 24.156592108010955,
+   "dimma_suplight_ssim": 0.614441843276365,
+   "dimma_suplight_de": 9.30849960245882
+  },
+  {
+   "image": "2055.jpg",
+   "dimma_oracle_psnr": 23.837364929178687,
+   "dimma_oracle_gtmpsnr": 23.761572326522487,
+   "dimma_oracle_ssim": 0.7442322237190284,
+   "dimma_oracle_de": 5.571329348532559,
+   "dimma_suplight_psnr": 19.20389730450347,
+   "dimma_suplight_gtmpsnr": 24.129587058930568,
+   "dimma_suplight_ssim": 0.6975798319853026,
+   "dimma_suplight_de": 9.259025359295748
+  },
+  {
+   "image": "2056.jpg",
+   "dimma_oracle_psnr": 18.677065364736055,
+   "dimma_oracle_gtmpsnr": 19.47662365430498,
+   "dimma_oracle_ssim": 0.6181434639093523,
+   "dimma_oracle_de": 10.195078460129055,
+   "dimma_suplight_psnr": 19.09389949897124,
+   "dimma_suplight_gtmpsnr": 19.332790629869315,
+   "dimma_suplight_ssim": 0.5400368426091201,
+   "dimma_suplight_de": 9.194149386868062
+  },
+  {
+   "image": "2057.jpg",
+   "dimma_oracle_psnr": 21.887338757564436,
+   "dimma_oracle_gtmpsnr": 21.709116117115812,
+   "dimma_oracle_ssim": 0.7326576371316801,
+   "dimma_oracle_de": 5.850093636134542,
+   "dimma_suplight_psnr": 20.852317364930432,
+   "dimma_suplight_gtmpsnr": 22.03492174160777,
+   "dimma_suplight_ssim": 0.7429236909950626,
+   "dimma_suplight_de": 7.598037117328248
+  },
+  {
+   "image": "2058.jpg",
+   "dimma_oracle_psnr": 21.338179935926618,
+   "dimma_oracle_gtmpsnr": 21.473913105202655,
+   "dimma_oracle_ssim": 0.7307504304604476,
+   "dimma_oracle_de": 7.340476477698914,
+   "dimma_suplight_psnr": 19.212724043347286,
+   "dimma_suplight_gtmpsnr": 22.32923767688395,
+   "dimma_suplight_ssim": 0.6943007286561063,
+   "dimma_suplight_de": 8.934304047937252
+  },
+  {
+   "image": "2059.jpg",
+   "dimma_oracle_psnr": 25.006280475569376,
+   "dimma_oracle_gtmpsnr": 24.957629386915478,
+   "dimma_oracle_ssim": 0.6897264930206194,
+   "dimma_oracle_de": 5.36379048314281,
+   "dimma_suplight_psnr": 24.831829610314443,
+   "dimma_suplight_gtmpsnr": 24.760318681096138,
+   "dimma_suplight_ssim": 0.6900202375815004,
+   "dimma_suplight_de": 5.372164639962614
+  },
+  {
+   "image": "2060.jpg",
+   "dimma_oracle_psnr": 25.468445366668075,
+   "dimma_oracle_gtmpsnr": 25.468445366668075,
+   "dimma_oracle_ssim": 0.6357246777141495,
+   "dimma_oracle_de": 6.304738527121612,
+   "dimma_suplight_psnr": 24.434200820614926,
+   "dimma_suplight_gtmpsnr": 25.41908772843799,
+   "dimma_suplight_ssim": 0.6289526691612665,
+   "dimma_suplight_de": 6.631495244842913
+  },
+  {
+   "image": "2061.jpg",
+   "dimma_oracle_psnr": 23.63557576835831,
+   "dimma_oracle_gtmpsnr": 23.783227932799434,
+   "dimma_oracle_ssim": 0.6220215949444934,
+   "dimma_oracle_de": 6.328411472632752,
+   "dimma_suplight_psnr": 21.204391143397295,
+   "dimma_suplight_gtmpsnr": 22.85762082790304,
+   "dimma_suplight_ssim": 0.5851209906513946,
+   "dimma_suplight_de": 7.955305013010437
+  },
+  {
+   "image": "2062.jpg",
+   "dimma_oracle_psnr": 22.73528759875554,
+   "dimma_oracle_gtmpsnr": 23.020572390841714,
+   "dimma_oracle_ssim": 0.696060675707964,
+   "dimma_oracle_de": 5.565748628980102,
+   "dimma_suplight_psnr": 21.14916256368892,
+   "dimma_suplight_gtmpsnr": 22.11104493968515,
+   "dimma_suplight_ssim": 0.6877944476035198,
+   "dimma_suplight_de": 7.564682804108614
+  },
+  {
+   "image": "2063.jpg",
+   "dimma_oracle_psnr": 26.630924974808515,
+   "dimma_oracle_gtmpsnr": 27.030070627362978,
+   "dimma_oracle_ssim": 0.6600007854255754,
+   "dimma_oracle_de": 5.703949938077098,
+   "dimma_suplight_psnr": 26.585774946553737,
+   "dimma_suplight_gtmpsnr": 26.758884949356904,
+   "dimma_suplight_ssim": 0.6570582179098741,
+   "dimma_suplight_de": 5.422011359446953
+  },
+  {
+   "image": "2065.jpg",
+   "dimma_oracle_psnr": 19.37714291591671,
+   "dimma_oracle_gtmpsnr": 19.378082296188207,
+   "dimma_oracle_ssim": 0.5875522504474713,
+   "dimma_oracle_de": 7.158241452515533,
+   "dimma_suplight_psnr": 16.975084586191976,
+   "dimma_suplight_gtmpsnr": 18.730572382446276,
+   "dimma_suplight_ssim": 0.5696501244729556,
+   "dimma_suplight_de": 10.891866397702003
+  },
+  {
+   "image": "2066.jpg",
+   "dimma_oracle_psnr": 18.83148350516216,
+   "dimma_oracle_gtmpsnr": 18.806420274702557,
+   "dimma_oracle_ssim": 0.452984927751976,
+   "dimma_oracle_de": 7.962905833725521,
+   "dimma_suplight_psnr": 17.605047439054587,
+   "dimma_suplight_gtmpsnr": 18.560517454578143,
+   "dimma_suplight_ssim": 0.45352098548265873,
+   "dimma_suplight_de": 10.360820069116784
+  }
+ ]
+}
